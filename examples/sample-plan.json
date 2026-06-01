@@ -1,0 +1,151 @@
+{
+  "page": {
+    "name": "示例架构图",
+    "widthPx": 1200,
+    "heightPx": 760,
+    "scalePxPerInch": 100
+  },
+  "shapes": [
+    {
+      "id": "title",
+      "type": "text",
+      "x1": 420,
+      "y1": 28,
+      "x2": 780,
+      "y2": 72,
+      "text": "业务系统架构图",
+      "style": {
+        "fontFace": "Microsoft YaHei",
+        "fontSize": 22,
+        "bold": true,
+        "textColor": "RGB(0,120,150)"
+      }
+    },
+    {
+      "id": "boundary",
+      "type": "roundedRect",
+      "x1": 60,
+      "y1": 100,
+      "x2": 1140,
+      "y2": 700,
+      "text": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(70,95,140)",
+        "weight": 1.4,
+        "dash": true,
+        "rounding": 0.08
+      }
+    },
+    {
+      "id": "client",
+      "type": "roundedRect",
+      "x1": 110,
+      "y1": 310,
+      "x2": 280,
+      "y2": 390,
+      "text": "客户端",
+      "style": {
+        "fill": "RGB(238,247,255)",
+        "line": "RGB(62,139,204)",
+        "fontSize": 12,
+        "bold": true,
+        "rounding": 0.06
+      }
+    },
+    {
+      "id": "service-group",
+      "type": "group",
+      "children": [
+        {
+          "id": "api",
+          "type": "roundedRect",
+          "x1": 430,
+          "y1": 230,
+          "x2": 620,
+          "y2": 310,
+          "text": "API 服务",
+          "style": {
+            "fill": "RGB(231,252,255)",
+            "line": "RGB(35,188,211)",
+            "fontSize": 11,
+            "rounding": 0.06
+          }
+        },
+        {
+          "id": "worker",
+          "type": "roundedRect",
+          "x1": 430,
+          "y1": 410,
+          "x2": 620,
+          "y2": 490,
+          "text": "任务服务",
+          "style": {
+            "fill": "RGB(248,244,255)",
+            "line": "RGB(126,95,190)",
+            "fontSize": 11,
+            "rounding": 0.06
+          }
+        }
+      ]
+    },
+    {
+      "id": "db",
+      "type": "oval",
+      "x1": 860,
+      "y1": 315,
+      "x2": 1020,
+      "y2": 445,
+      "text": "数据库",
+      "style": {
+        "fill": "RGB(255,249,230)",
+        "line": "RGB(210,150,40)",
+        "fontSize": 12,
+        "bold": true
+      }
+    },
+    {
+      "id": "client-api",
+      "type": "line",
+      "x1": 280,
+      "y1": 350,
+      "x2": 430,
+      "y2": 270,
+      "arrow": "end",
+      "style": {
+        "weight": 1.2
+      }
+    },
+    {
+      "id": "client-worker",
+      "type": "polyline",
+      "points": [[280, 350], [350, 350], [350, 450], [430, 450]],
+      "arrow": "end",
+      "style": {
+        "weight": 1.2
+      }
+    },
+    {
+      "id": "api-db",
+      "type": "polyline",
+      "points": [[620, 270], [740, 270], [740, 380], [860, 380]],
+      "arrow": "end",
+      "style": {
+        "weight": 1.2,
+        "dash": true
+      }
+    },
+    {
+      "id": "worker-db",
+      "type": "line",
+      "x1": 620,
+      "y1": 450,
+      "x2": 860,
+      "y2": 380,
+      "arrow": "end",
+      "style": {
+        "weight": 1.2
+      }
+    }
+  ]
+}

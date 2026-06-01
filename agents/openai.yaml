@@ -1,0 +1,8 @@
+interface:
+  display_name: "ViSiO自动画图"
+  short_description: "参考图转可编辑Visio"
+  brand_color: "#00A6C8"
+  default_prompt: "使用 $visio-auto-draw，把这张参考图拆解成结构化 plan，并生成可编辑 Visio 文件。"
+
+policy:
+  allow_implicit_invocation: true
